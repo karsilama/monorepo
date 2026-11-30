@@ -3,7 +3,7 @@
   class="rounded-lg border border-slate-200 bg-white"
 >
   @for (id of ids; track id) {
-    <li class="px-4 py-3">
+    <li [class.highlight]="highlightedId() === id" class="px-4 py-3">
       <a [routerLink]="['/product/scroll-testing-detail', id]">
         ID: {{ id }}
       </a>
