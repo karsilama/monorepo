@@ -1,0 +1,12 @@
+.highlight {
+  animation: highlight-fade 2s ease-out forwards;
+}
+
+@keyframes highlight-fade {
+  from {
+    background-color: rgb(254, 240, 138);
+  }
+  to {
+    background-color: transparent;
+  }
+}

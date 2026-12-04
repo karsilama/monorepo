@@ -8,20 +8,7 @@ import { HighlightService } from "../../../core/utils/highlight.service";
 @Component({
   selector: "product-scroll-testing",
   templateUrl: "./scroll-testing.html",
-  styles: `
-    .highlight {
-      animation: highlight-fade 2s ease-out forwards;
-    }
-
-    @keyframes highlight-fade {
-      from {
-        background-color: rgb(254, 240, 138);
-      }
-      to {
-        background-color: transparent;
-      }
-    }
-  `,
+  styleUrl: "./scroll-testing-highlight.scss",
   imports: [RouterLink],
 })
 export class ScrollTesting {
